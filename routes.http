@@ -1,4 +1,4 @@
-POST http://localhost:3333/videos
+POST https://node-do-zero-8hvn.onrender.com/videos
 Content-Type: application/json
 
 {
@@ -9,11 +9,11 @@ Content-Type: application/json
 
 ###
 
-GET http://localhost:3333/videos?search=node
+GET https://node-do-zero-8hvn.onrender.com/videos
 
 ###
 
-PUT http://localhost:3333/videos/533af498-579a-4d6a-9975-c58b5b6162a5
+PUT https://node-do-zero-8hvn.onrender.com/videos/533af498-579a-4d6a-9975-c58b5b6162a5
 Content-Type: application/json
 
 {
@@ -23,4 +23,4 @@ Content-Type: application/json
 }
 
 ###
-DELETE http://localhost:3333/videos/533af498-579a-4d6a-9975-c58b5b6162a5
+DELETE https://node-do-zero-8hvn.onrender.com/videos/533af498-579a-4d6a-9975-c58b5b6162a5
